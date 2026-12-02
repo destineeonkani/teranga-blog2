@@ -1,4 +1,3 @@
-
 import { useState } from 'react'
 import {
   createBrowserRouter,
@@ -53,7 +52,9 @@ const router = createBrowserRouter([
       { path: '*', Component: Introuvable },
     ],
   },
-])
+], {
+  basename: import.meta.env.BASE_URL,
+})
 
 function App() {
   return <RouterProvider router={router} />
