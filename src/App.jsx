@@ -1,3 +1,4 @@
+
 import { useState } from 'react'
 import {
   createBrowserRouter,
@@ -5,15 +6,13 @@ import {
   Outlet
 } from 'react-router'
 import { RouterProvider } from 'react-router/dom'
-
 import Accueil from './pages/Accueil'
 import Articles from './pages/Articles'
 import DetailArticle from './pages/DetailArticle'
 import Auteurs from './pages/Auteurs'
 import Auteur from './pages/Auteur'
 import Favoris from './pages/Favoris'
-import Introuvable from './pages/introuvable'
-
+import Introuvable from './pages/Introuvable'
 import './App.css'
 
 function Layout() {
@@ -24,7 +23,6 @@ function Layout() {
       <header className="site-header">
         <div className="header-container">
           <h1 className="logo">Teranga Blog</h1>
-
           <nav className="navigation">
             <NavLink to="/" end>Accueil</NavLink>
             <NavLink to="/articles">Articles</NavLink>
